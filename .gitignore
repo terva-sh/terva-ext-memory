@@ -1,0 +1,5 @@
+# build output (the launcher's binary; exec target of run.sh)
+/terva-ext-memory
+/bin/
+
+# memory is written to the host's per-project data dir, never next to the binary

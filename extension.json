@@ -1,0 +1,8 @@
+{
+  "name": "memory",
+  "version": "0.2.0",
+  "exec": "./run.sh",
+  "language": "go",
+  "description": "Agent-curated long-term memory (per-project and cross-project user) injected at session start",
+  "enabled": true
+}

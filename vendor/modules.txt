@@ -1,0 +1,4 @@
+# terva.sh/terva v0.108.1
+## explicit; go 1.22
+terva.sh/terva/packages/agent/ext
+terva.sh/terva/packages/agent/extproto
